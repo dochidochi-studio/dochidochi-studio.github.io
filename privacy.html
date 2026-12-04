@@ -35,6 +35,7 @@
 <table>
 <tr><th>서비스</th><th>처리 정보</th><th>목적</th></tr>
 <tr><td>Google AdMob (광고)</td><td>광고 ID, 기기 정보(기종·OS·언어), IP 주소, 광고 상호작용 정보</td><td>광고 표시, 광고 성과 측정, 부정 사용 방지</td></tr>
+<tr><td>Unity Ads (광고 — Google AdMob 미디에이션으로 함께 광고를 내는 광고 파트너)</td><td>광고 ID, 기기 정보(기종·OS·언어), IP 주소, 광고 상호작용 정보</td><td>광고 표시, 광고 성과 측정, 부정 사용 방지</td></tr>
 <tr><td>Google Play 결제</td><td>구매 내역(결제 정보는 Google이 처리하며 개발자에게 제공되지 않음)</td><td>인앱 상품 결제 및 구매 복원</td></tr>
 <tr><td>Google Play 게임즈 서비스 (순위표)</td><td>Play 게임즈 플레이어 ID·닉네임·프로필 이미지, 게임 점수(오늘의 순위 하루 누적 점수, 랭킹전 하루·주간 합계)</td><td>전 세계 순위표 표시 — 닉네임과 점수는 다른 이용자에게 공개됩니다. Play 게임즈에 로그인한 경우에만 처리되며, 공개 범위는 Play 게임즈 앱의 프로필 설정에서 바꿀 수 있습니다.</td></tr>
 </table>
@@ -42,7 +43,7 @@
 <h2>3. 맞춤형 광고 거부</h2>
 <p>앱 설정에서 「🎯 맞춤 광고」를 끄거나, 기기 설정 › Google › 광고(또는 개인정보 보호 › 광고)에서 광고 ID를 재설정하거나 삭제하여 맞춤형 광고를 거부할 수 있습니다. 유럽 경제 지역 등에서는 앱 실행 시 동의 화면이 표시될 수 있습니다.</p>
 <h2>3-1. 미국 일부 주 거주자</h2>
-<p>캘리포니아 등 미국 일부 주 법률에 따른 광고 목적의 개인정보 판매·공유 거부는, 앱 설정에서 「🎯 맞춤 광고」를 끄면 됩니다(끄면 Google AdMob이 개인 맞춤이 아닌 광고만 표시합니다). 개발자는 이용자의 개인정보를 직접 판매하지 않으며, 광고 관련 정보는 Google AdMob이 처리합니다. 또한 Google Play가 제공하는 연령 정보로 18세 미만으로 확인된 이용자에게는 맞춤형 광고를 표시하지 않습니다. 이 연령 정보는 기기 안에서만 쓰이고 개발자에게 전송되지 않습니다.</p>
+<p>캘리포니아 등 미국 일부 주 법률에 따른 광고 목적의 개인정보 판매·공유 거부는, 앱 설정에서 「🎯 맞춤 광고」를 끄면 됩니다(끄면 Google AdMob이 개인 맞춤이 아닌 광고만 표시하고, 광고 파트너 Unity Ads에도 판매·공유 거부를 알립니다). 개발자는 이용자의 개인정보를 직접 판매하지 않으며, 광고 관련 정보는 Google AdMob과 위 광고 파트너가 처리합니다. 또한 Google Play가 제공하는 연령 정보로 18세 미만으로 확인된 이용자에게는 맞춤형 광고를 표시하지 않으며, 광고 파트너에도 이를 알립니다. 이 연령 정보는 기기 안에서만 쓰이고 개발자에게 전송되지 않습니다.</p>
 <h2>4. 아동의 개인정보</h2>
 <p>앱은 만 13세 미만 아동을 주 대상으로 하지 않으며, 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
 <h2>5. 보관 및 파기</h2>
@@ -65,6 +66,7 @@
 <table>
 <tr><th>Service</th><th>Data</th><th>Purpose</th></tr>
 <tr><td>Google AdMob (ads)</td><td>Advertising ID, device information (model, OS, language), IP address, ad interaction data</td><td>Showing ads, measuring ad performance, fraud prevention</td></tr>
+<tr><td>Unity Ads (ads — a partner that also serves ads through Google AdMob mediation)</td><td>Advertising ID, device information (model, OS, language), IP address, ad interaction data</td><td>Showing ads, measuring ad performance, fraud prevention</td></tr>
 <tr><td>Google Play Billing</td><td>Purchase records (payment details are handled by Google and never shared with us)</td><td>Processing and restoring in-app purchases</td></tr>
 <tr><td>Google Play Games Services (leaderboards)</td><td>Play Games player ID, nickname and profile image; game scores (Today's Ranking daily total; Ranked daily and weekly totals)</td><td>Showing the global leaderboards — your nickname and score are visible to other players. Only processed if you are signed in to Play Games; you can change your visibility in your Play Games profile settings.</td></tr>
 </table>
@@ -72,7 +74,7 @@
 <h2>3. Opting out of personalized ads</h2>
 <p>You can turn off "🎯 Personalized ads" in the App's Settings, or reset or delete your advertising ID in your device settings (Settings › Google › Ads, or Privacy › Ads). Users in regions such as the EEA may see a consent form when the App starts.</p>
 <h2>3-1. Residents of certain U.S. states</h2>
-<p>Under the laws of California and certain other U.S. states, you can opt out of the "sale" or "sharing" of personal information for advertising by turning off "🎯 Personalized ads" in the App's Settings (Google AdMob then shows only non-personalized ads). We do not sell your personal information ourselves; ad-related data is processed by Google AdMob. Users whom Google Play's age signals identify as under 18 are not shown personalized ads. This age information is used only on the device and is never sent to us.</p>
+<p>Under the laws of California and certain other U.S. states, you can opt out of the "sale" or "sharing" of personal information for advertising by turning off "🎯 Personalized ads" in the App's Settings (Google AdMob then shows only non-personalized ads, and we tell our ad partner Unity Ads that you opted out of sale/sharing). We do not sell your personal information ourselves; ad-related data is processed by Google AdMob and this ad partner. Users whom Google Play's age signals identify as under 18 are not shown personalized ads, and we pass this on to our ad partner as well. This age information is used only on the device and is never sent to us.</p>
 <h2>4. Children</h2>
 <p>The App is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
 <h2>5. Retention</h2>
@@ -95,6 +97,7 @@
 <table>
 <tr><th>サービス</th><th>取り扱う情報</th><th>目的</th></tr>
 <tr><td>Google AdMob(広告)</td><td>広告ID、端末情報(機種・OS・言語)、IPアドレス、広告の操作情報</td><td>広告の表示、広告効果の測定、不正防止</td></tr>
+<tr><td>Unity Ads(広告 — Google AdMob メディエーションで広告を配信する広告パートナー)</td><td>広告ID、端末情報(機種・OS・言語)、IPアドレス、広告の操作情報</td><td>広告の表示、広告効果の測定、不正防止</td></tr>
 <tr><td>Google Play 決済</td><td>購入履歴(決済情報はGoogleが処理し、開発者には提供されません)</td><td>アプリ内購入の処理と復元</td></tr>
 <tr><td>Google Play ゲームズ サービス(ランキング)</td><td>Play ゲームズのプレイヤーID・ニックネーム・プロフィール画像、ゲームのスコア(今日のランキングの1日の合計、ランキング戦の日・週の合計)</td><td>世界ランキングの表示 — ニックネームとスコアは他のプレイヤーに公開されます。Play ゲームズにログインしている場合のみ取り扱われ、公開範囲は Play ゲームズ アプリのプロフィール設定で変更できます。</td></tr>
 </table>
@@ -102,7 +105,7 @@
 <h2>3. パーソナライズド広告の停止</h2>
 <p>アプリの設定で「🎯 パーソナライズド広告」をオフにするか、端末の設定 › Google › 広告(またはプライバシー › 広告)から、広告IDのリセットまたは削除ができます。EEA などの地域では、起動時に同意画面が表示される場合があります。</p>
 <h2>3-1. 米国の一部の州にお住まいの方</h2>
-<p>カリフォルニア州など米国の一部の州の法律に基づき、アプリの設定で「🎯 パーソナライズド広告」をオフにすると、広告目的での個人情報の販売・共有を拒否できます(Google AdMob はパーソナライズされていない広告のみを表示します)。開発者が個人情報を直接販売することはなく、広告に関する情報は Google AdMob が取り扱います。また、Google Play の年齢情報で18歳未満と確認された方には、パーソナライズド広告を表示しません。この年齢情報は端末内でのみ使われ、開発者には送信されません。</p>
+<p>カリフォルニア州など米国の一部の州の法律に基づき、アプリの設定で「🎯 パーソナライズド広告」をオフにすると、広告目的での個人情報の販売・共有を拒否できます(Google AdMob はパーソナライズされていない広告のみを表示し、広告パートナーの Unity Ads にも販売・共有の拒否を伝えます)。開発者が個人情報を直接販売することはなく、広告に関する情報は Google AdMob と上記の広告パートナーが取り扱います。また、Google Play の年齢情報で18歳未満と確認された方には、パーソナライズド広告を表示せず、広告パートナーにもその旨を伝えます。この年齢情報は端末内でのみ使われ、開発者には送信されません。</p>
 <h2>4. お子さまの情報</h2>
 <p>本アプリは13歳未満のお子さまを主な対象としておらず、お子さまの個人情報を意図的に収集することはありません。</p>
 <h2>5. 保存期間</h2>
